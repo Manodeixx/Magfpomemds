@@ -3,7 +3,7 @@
 scribble_font_bake_outline_and_shadow("fnt_matchup", "fnt_matchup_outline", 1, 1, SCRIBBLE_OUTLINE.EIGHT_DIR, 0, false);
 scribble_font_set_default("fnt_matchup_outline");
 scribble_anim_wave(2, 25, .1);
-window_set_fullscreen(true);
+
 draw_set_font(fnt_matchup);
 audio_group_load(gp_musics);
 audio_group_load(gp_sounds);
@@ -11,7 +11,7 @@ global.pause = false;
 global.time = 0;
 
 display_reset(0, 1);
-
+step_pos = true;
 global.stage = 0;
 
 // --- UPGRADES
