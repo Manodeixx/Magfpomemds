@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"VECTOR2D",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"VECTOR2D",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

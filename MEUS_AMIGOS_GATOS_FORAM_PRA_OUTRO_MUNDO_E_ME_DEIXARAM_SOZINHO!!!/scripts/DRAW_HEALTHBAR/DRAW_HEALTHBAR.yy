@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"DRAW_HEALTHBAR",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"DRAW_HEALTHBAR",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

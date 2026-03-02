@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"RAYCAST",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"RAYCAST",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_upgrade_buy",
+  "audioGroupId":{
+    "name":"gp_sounds",
+    "path":"audiogroups/gp_sounds",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.46442178,
+  "exportDir":"",
+  "name":"snd_upgrade_buy",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_upgrade_buy.wav",
+  "volume":0.5,
+}

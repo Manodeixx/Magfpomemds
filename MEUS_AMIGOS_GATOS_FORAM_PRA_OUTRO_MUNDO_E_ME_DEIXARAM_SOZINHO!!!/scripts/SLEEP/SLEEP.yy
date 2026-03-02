@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SLEEP",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SLEEP",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

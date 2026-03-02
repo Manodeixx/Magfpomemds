@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"DRAW_PERSPECTIVE",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"DRAW_PERSPECTIVE",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

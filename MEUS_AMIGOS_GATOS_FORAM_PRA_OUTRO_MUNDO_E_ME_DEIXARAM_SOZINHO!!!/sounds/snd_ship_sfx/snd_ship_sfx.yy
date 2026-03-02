@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_ship_sfx",
+  "audioGroupId":{
+    "name":"gp_sounds",
+    "path":"audiogroups/gp_sounds",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":3.0243084,
+  "exportDir":"",
+  "name":"snd_ship_sfx",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_ship_sfx.mp3",
+  "volume":0.75,
+}
